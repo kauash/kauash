@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Kauash</h1>
 
-<p align="center">Kotlin & Rust developer. Project manager and web designer at <a href="https://github.com/ServidorHarmony">@ServidorHarmony</a>.</p>
+<p align="center">Kotlin & Rust developer. Project manager and web designer at <a href="https://github.com/networkharmony">@networkharmony</a>.</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=kotlin,rust,java,gradle,linux,git&theme=dark">
