@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="PROJECT V. An unannounced game project">
+  <rect width="880" height="240" rx="6" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="879" height="239" rx="6" fill="none" stroke="#30363d"/>
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="440" y="122" font-size="44" font-weight="300" letter-spacing="18" fill="#e6edf3">PROJECT V</text>
+    <line x1="410" y1="150" x2="470" y2="150" stroke="#7d8590" stroke-width="1"/>
+    <text x="440" y="182" font-size="14" letter-spacing="4" fill="#7d8590">AN UNANNOUNCED GAME PROJECT</text>
+  </g>
+</svg>
