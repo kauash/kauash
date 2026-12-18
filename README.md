@@ -2,6 +2,11 @@
 
 <p>Web Designer &nbsp;|&nbsp; Software &amp; Game Development</p>
 
+<p>
+  <a href="https://discord.com/users/1342555605604499627"><img src="https://img.shields.io/badge/-kauash-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://x.com/eukauash"><img src="https://img.shields.io/badge/-@eukauash-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+</p>
+
 <h3>Selected Projects</h3>
 
 <img src="assets/project-v.svg" width="100%" alt="PROJECT V. An unannounced game project">
