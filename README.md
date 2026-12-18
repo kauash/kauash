@@ -1,6 +1,6 @@
 <h1>Kauash</h1>
 
-<p>I'm Kauash. I enjoy bringing ideas to life, creating worlds, stories, and experiences both within and beyond Minecraft.</p>
+<p>👋 I'm Kauash. I enjoy bringing ideas to life, creating worlds, stories, and experiences both within and beyond Minecraft.</p>
 
 <p>
   <a href="https://discord.com/users/1342555605604499627"><img src="https://img.shields.io/badge/-kauash-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
