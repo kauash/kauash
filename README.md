@@ -2,40 +2,14 @@
 
 <p>Web Designer &nbsp;|&nbsp; Software &amp; Game Development</p>
 
-<p>I design and build digital products, from the web to games.</p>
+<h3>Selected Projects</h3>
 
-<br>
+<img src="assets/project-v.svg" width="100%" alt="PROJECT V. An unannounced game project">
 
-<h2>Selected Projects</h2>
+<p>An independent browser-based RPG, currently in development.<br>
+<sub>IN DEVELOPMENT &nbsp;·&nbsp; PRIVATE</sub></p>
 
-<br>
+<a href="https://redeharmony.com"><img src="assets/harmony-network.svg" width="100%" alt="Harmony Network. Established in 2019"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-v-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-v-light.svg">
-  <img src="assets/project-v-light.svg" width="100%" alt="PROJECT V. An unannounced game project">
-</picture>
-
-<h3>PROJECT V</h3>
-
-<p>An independent browser RPG in development. PROJECT V is a temporary codename.</p>
-
-<table>
-  <tr><td><sub>STATUS</sub></td><td>In Development</td></tr>
-  <tr><td><sub>PLATFORM</sub></td><td>Web</td></tr>
-  <tr><td><sub>GENRE</sub></td><td>RPG</td></tr>
-  <tr><td><sub>RELEASE DATE</sub></td><td>Undisclosed</td></tr>
-  <tr><td><sub>SOURCE CODE</sub></td><td>Private</td></tr>
-</table>
-
-<br>
-
-<a href="https://redeharmony.com">
-  <img src="assets/harmony-logo.png" width="72" height="72" alt="Harmony Network">
-</a>
-
-<h3>Harmony Network</h3>
-
-<p>A Brazilian Minecraft server network, founded in 2019. Our goal is to create and explore new ways for players to have fun.</p>
-
-<p><a href="https://redeharmony.com">redeharmony.com</a></p>
+<p>A Brazilian Minecraft server network. Our goal is to create and explore new ways for players to have fun.<br>
+<sub><a href="https://redeharmony.com">REDEHARMONY.COM</a></sub></p>

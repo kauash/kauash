@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="PROJECT V. An unannounced game project">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111214"/><stop offset="1" stop-color="#08090a"/></linearGradient>
+    <pattern id="ln" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><line x1="0" y1="0" x2="0" y2="14" stroke="#ffffff" stroke-opacity="0.035"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="1"/></linearGradient>
+    <mask id="m"><rect width="880" height="300" fill="url(#fade)"/></mask>
+    <clipPath id="c"><rect width="880" height="300" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="880" height="300" fill="url(#bg)"/>
+    <rect width="880" height="300" fill="url(#ln)" mask="url(#m)"/>
+    <circle cx="690" cy="150" r="104" fill="none" stroke="#ffffff" stroke-opacity="0.06"/>
+    <circle cx="690" cy="150" r="132" fill="none" stroke="#ffffff" stroke-opacity="0.03"/>
+    <polygon points="622,92 652,92 690,196 675,236" fill="#e6e8eb"/>
+    <polygon points="728,92 758,92 705,236 690,196" fill="#7c828a"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="299" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="56" y="100" font-size="14" letter-spacing="4" fill="#6c7178">01 — GAME DEVELOPMENT</text>
+    <text x="54" y="166" font-size="50" font-weight="600" letter-spacing="10" fill="#f2f3f5">PROJECT V</text>
+    <text x="56" y="208" font-size="20" fill="#8b9097">An unannounced game project</text>
+  </g>
+</svg>
