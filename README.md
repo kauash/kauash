@@ -5,6 +5,7 @@
 <p>
   <a href="https://discord.com/users/1342555605604499627"><img src="https://img.shields.io/badge/-kauash-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://x.com/eukauash"><img src="https://img.shields.io/badge/-@eukauash-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://kauash.site"><img src="https://img.shields.io/badge/Trailer%20Creator-kauash.site-E6E8EB?style=flat-square&labelColor=111214" alt="Trailer Creator: kauash.site"></a>
 </p>
 
 <h3>Selected Projects</h3>
